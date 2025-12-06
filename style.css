@@ -1,0 +1,128 @@
+/* Estilos Generales */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Fondo con gradiente rosa */
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 20px 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    /* Efecto de cristal esmerilado */
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    animation: fadeIn 2s ease-in-out;
+    max-width: 90%; /* Ajuste para móviles */
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Mensajes */
+.message {
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* --- Estilos para el Poema --- */
+.poema {
+    max-width: 600px;
+    margin: 20px auto 30px;
+    padding: 15px;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.15); /* Fondo semitransparente para destacarlo */
+    border-radius: 10px;
+    font-size: 1.1em;
+    line-height: 1.5;
+    text-shadow: none;
+}
+
+.poema p {
+    margin: 3px 0;
+}
+
+.poema .final-message {
+    font-weight: bold;
+    color: #ffd700; /* Color dorado para el mensaje final */
+    margin-top: 15px;
+    font-size: 1.2em;
+    text-align: center;
+}
+/* --------------------------- */
+
+/* Contador de tiempo */
+#heart-counter p {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#time span {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #e91e63; /* Rosa fuerte para los números */
+    display: inline-block;
+    margin: 0 5px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo del Corazón (basado en CSS puro) */
+.heart {
+    position: relative;
+    width: 100px;
+    height: 90px;
+    margin: 50px auto 20px;
+    transform: rotate(-45deg);
+    background-color: #e91e63;
+    animation: pulse 1.5s infinite; /* Animación de latido */
+}
+
+/* Creación de la forma del corazón con pseudo-elementos */
+.heart:before,
+.heart:after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #e91e63;
+    border-radius: 50%;
+}
+
+.heart:before {
+    top: -50px;
+    left: 0;
+}
+
+.heart:after {
+    top: 0;
+    left: 50px;
+}
+
+/* Definición de la animación de latido */
+@keyframes pulse {
+    0% { transform: scale(1) rotate(-45deg); }
+    50% { transform: scale(1.1) rotate(-45deg); }
+    100% { transform: scale(1) rotate(-45deg); }
+}
